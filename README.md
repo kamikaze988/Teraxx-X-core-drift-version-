@@ -1,6 +1,10 @@
 
 
-<div align="center">
+<div<img width="4064" height="3048" alt="1000005069" src="https://github.com/user-attachments/assets/02a452f0-cf32-41b7-af06-6a17fa2e89d7" />
+<img width="4064" height="3048" alt="1000005070" src="https://github.com/user-attachments/assets/8844e169-267d-4270-96aa-c870c3d35b13" />
+<img width="4064" height="3048" alt="1000005071" src="https://github.com/user-attachments/assets/f861c078-9de1-43e0-b9e7-0835cacdf386" />
+<img width="4064" height="3048" alt="1000005066" src="https://github.com/user-attachments/assets/8315ef58-b663-448d-817d-0a1fca606c54" />
+ align="center">
   <h1>PROJECT C10-VIPER — DRIFT TELEMETRY CORE</h1>
   <h3><i>"Drifting Beyond Cardboard."</i></h3>
   <p>An ESP32-powered, custom-built cardboard RC drift truck featuring high-speed telemetry logging, hybrid halo lighting, and dual-tier Viper/Hellcat aesthetics.</p>
