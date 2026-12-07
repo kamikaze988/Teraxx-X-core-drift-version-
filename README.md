@@ -95,11 +95,10 @@ For more info, drop comments or open an Issue!
 
 If you'd like to support this project, you can send empty Amazon boxes, hot glue sticks, or 100µF capacitors to my garage.
 
-(Or, if you really want to mimic the crypto thing: USDT (TRC-20) here:
-TDD4eFM4tTyYeuL4TDLT4PW379f2hFdfM7 )
+( support me by sending usdt crypto coins to this tron network address TDD4eFM4tTyYeuL4TDLT4PW379f2hFdfM7)
 
 ---
 
 <div align="center">
-  <b>Built from scratch and inspired by a builder who refuses to pay $60 for a piece of clear plastic.</b>
+  <b>Built from scratch and inspired by a builder who refuses to pay $150 for an rc drift truck.</b>
 </div>
