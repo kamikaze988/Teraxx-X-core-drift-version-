@@ -89,7 +89,7 @@ Project Goal
 
 The goal of the C10-VIPER is to push the boundaries of what a DIY hobbyist platform can do. By combining the raw, grassroots aesthetic of cardboard fabrication with ESP32 embedded signal processing, I aim to create a drift machine that is more fun, smarter, and uniquely personalized than any off-the-shelf body shell.
 
-For more info, drop comments or open an Issue!
+For more info, drop comments, open an Issue! or visit my YouTube channel (https://youtube.com/@uk.ueditz?si=vtVVQCiEPUfWfGXV)
 
  Support the C10-VIPER Build
 
